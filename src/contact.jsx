@@ -1,3 +1,4 @@
+// Final cleanup
 import { useState } from "react"; //to store and update user data
 import { useNavigate } from "react-router-dom"; //redirect after submitting
 
