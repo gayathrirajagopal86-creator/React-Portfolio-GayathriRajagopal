@@ -1,3 +1,4 @@
+// About page updated
 import picture from './assets/picture.jpg'; //my picture
 import myPDF from './assets/Resume_portfolio.pdf'; //my resume
 export default function About() {
